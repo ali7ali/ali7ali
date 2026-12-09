@@ -47,6 +47,6 @@ Most backend engineers debug one codebase for years. I diagnose root causes acro
 * LinkedIn: [ali16ali](https://www.linkedin.com/in/ali16ali)
 * Website: [ali-ali.org](https://ali-ali.org/)
 * WordPress: [profiles.wordpress.org/ali7ali](https://profiles.wordpress.org/ali7ali)
-* Stack Overflow: [ali-ali](https://stackoverflow.com/users/10470283/ali-ali)
+* Stack Overflow: [ali-ali](https://stackoverflow.com/users/ali-ali)
 
 10+ years in software engineering. PHP & Laravel primary. Based in Dubai, UAE.
